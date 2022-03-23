@@ -1,9 +1,8 @@
-# Rik's Wiki
-
 Unten findet ihr eine kleine Sammlung an Erklärungen die sich bestimmt noch füllen wird. :)
 
+# If-Anweisungen
 
-## KLEINE ERLÄUTERUNG ZU IF-ANWEISUNGEN UND MEINEM CODE
+**KLEINE ERLÄUTERUNG ZU IF-ANWEISUNGEN UND MEINEM CODE**
 
 Eine IF-Anweisung erwartet immer einen boolschen Wert: true/false, 1/0, an/aus, schwarz/weiß.
 
