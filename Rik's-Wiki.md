@@ -44,6 +44,8 @@ negieren und so zu _richtig_ ändern.
 
 **Hier nun die Erklärung zu meinem Code:**  
 
+Bezogen auf [Zeile x]
+
 Das flag steht quasi für "die Zahl ist schon vorhanden und somit doppelt" und wird deshalb am  
 Anfang immer auf _false_ gesetzt weil wir ja davon ausgehen, dass die Zahl nicht doppelt ist.  
 Dann wird in der for-Schleife geprüft **OB** die Zahl schon vorhanden ist. **WENN** dem so ist, wird  
