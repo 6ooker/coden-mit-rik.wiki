@@ -1,3 +1,5 @@
+# Rik's Wiki
+
 Unten findet ihr eine kleine Sammlung an Erklärungen die sich bestimmt noch füllen wird. :)
 
 # If-Anweisungen
