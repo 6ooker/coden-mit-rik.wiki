@@ -8,9 +8,9 @@ Unten findet ihr eine kleine Sammlung an Erklärungen die sich bestimmt noch fü
 
 Eine If-Anweisung erwartet immer einen boolschen Wert: true/false, 1/0, an/aus, schwarz/weiß.  
 
-Dieser kann auch als eine logische Aussage da stehen, deshalb kann man auch etwas wie   
-`if (1 + 1 = 2)`      oder        `if (Tag nach Freitag = Samstag)`  
-schreiben. Da diese Aussagen nach der Evaluation _true_ sind würde der Codeblock der  
+Dieser kann auch als eine logische Aussage da stehen, deshalb kann man auch etwas  
+wie `if (1 + 1 = 2)`      oder        `if (Tag nach Freitag = Samstag)`  schreiben.  
+Da diese Aussagen nach der Evaluation _true_ sind würde der Codeblock der  
 If-Anweisung ausgeführt werden.  
 
 Etwas wie  
