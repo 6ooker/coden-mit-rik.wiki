@@ -1,1 +1,1 @@
-[Back Up](/6ooker/coden-mit-rik/wiki)
+[Back Home](/6ooker/coden-mit-rik/wiki)
