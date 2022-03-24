@@ -1,1 +1,1 @@
-[Back Up](/wiki)
+[Back Up](/wiki#)
