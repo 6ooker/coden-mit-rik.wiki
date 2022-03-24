@@ -56,7 +56,7 @@ das flag auf _true_ gesetzt und signalisiert "Achtung, die Zahl ist doppelt!".
 Der Code     `if (!flag)`     bedeutet also: nimm den Wert von "flag", und negier ihn.  
 Nur wenn das **ERGEBNIS** dieser Negation _true_ lautet wird der Codeblock ausgeführt.  
 Sprich, wenn die Zahl schon vorhanden ist ist `flag = "true"`, wird negiert und ist somit _false_  
-und die If-Anweisung wird **NICHT **ausgeführt, da sie dieses _false_ erhält.  
+und die If-Anweisung wird **NICHT** ausgeführt, da sie dieses _false_ erhält.  
 Man könnte diesen ganzen scheiß auch 20x verständlicher darstellen mit  
 `if (flag == false)`  da dann viel ersichtlicher ist, dass der Code nur dann ausgeführt wird,  
 wenn das flag auf _false_ gesetzt ist.  
