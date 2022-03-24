@@ -1,1 +1,1 @@
-[Back Up](https://github.com/6ooker/coden-mit-rik/wiki)
+[Back Up](/wiki)
