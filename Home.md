@@ -13,7 +13,8 @@ wie `if (1 + 1 = 2)`      oder        `if (Tag nach Freitag = Samstag)`  schreib
 Da diese Aussagen nach der Evaluation _true_ sind würde der Codeblock der  
 If-Anweisung ausgeführt werden.  
 
-<pre>Etwas wie <strong><em>if (2 + 4 = 200)</em></strong> würde den Codeblock nicht ausführen, da die Aussage nicht <i>true</i> ist.</pre>
+<pre>Etwas wie <strong><em>if (2 + 4 = 200)</em></strong> würde den Codeblock nicht ausführen,
+da die Aussage nicht <i>true</i> ist.</pre>
 
 Der Code innerhalb des Körpers der If-Anweisung wird **NUR DANN** ausgeführt, wenn der boolsche  
 Wert _true_ ist. Mit **ELSE-IF** kann man noch mehr Möglichkeiten überprüfen und mit **ELSE**, welches  
