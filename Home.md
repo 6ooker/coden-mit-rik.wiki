@@ -54,11 +54,13 @@ Der Code     `if (!flag)`     bedeutet also: nimm den Wert von `flag`, und negie
 Nur wenn das **ERGEBNIS** dieser Negation _true_ lautet wird der Codeblock ausgeführt.  
 Sprich, wenn die Zahl schon vorhanden ist ist `flag = "true"`, wird negiert und ist somit _false_  
 und die If-Anweisung wird **NICHT** ausgeführt, da sie dieses _false_ erhält.  
+
 Man könnte diesen ganzen scheiß auch 20x verständlicher darstellen mit  
 `if (flag == false)`  da dann viel ersichtlicher ist, dass der Code nur dann ausgeführt wird,  
 wenn das flag auf _false_ gesetzt ist.  
 Die von Bartelt in der Schule und mir hier genutzte Schreibweise ist allerdings deutlich kürzer  
 und wenn mans verstanden hat auch leichter. Außerdem  ｡ﾟ･*.☆ﾟ good-to-know ☆ﾟ.*･｡ﾟ   
 
-So, vielen Dank für eure Aufmerksamkeit, ich hoffe es war halbwegs verständlich und mehr als  
-eine Person liest das hier. Schickt mir gerne 200€ an paypal.me/erikkatzenberger
+
+_So, vielen Dank für eure Aufmerksamkeit, ich hoffe es war halbwegs verständlich und mehr als_  
+_eine Person liest das hier. Schickt mir gerne 200€ an paypal.me/erikkatzenberger_
